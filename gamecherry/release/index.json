@@ -1,0 +1,22 @@
+{
+	"timestamp": "2026/11/15 15:00:00",
+	"archives": [
+		"images.zip",
+		"tmx.zip",
+		"jsons/bkgs.json",
+		"jsons/blocks.json",
+		"jsons/bullets.json",
+		"jsons/enemies.json",
+		"jsons/gates.json",
+		"jsons/items.json",
+		"jsons/main.json",
+		"jsons/monster.json",
+		"jsons/player.json",
+		"jsons/stages.json",
+		"jsons/walls.json"
+	],
+	"todos": [
+		"01:- Ollamaが自動ステージ生成",
+		"02:- テーマ:倉庫番"
+	]
+}
